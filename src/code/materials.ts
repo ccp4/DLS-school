@@ -191,12 +191,18 @@ export const materials: {
   },
   {
     id: 28,
+    link: "./slides/XChem-Blake-Balcomb.pdf",
+    title: "Enabling Drug Discovery: Fragment Screening at Diamond Light Source",
+    description: "Blake Balcomb",
+  },
+  {
+    id: 29,
     link: "./slides/Modelling-Ligands-Rob-Nicholls.pdf",
     title: "Modelling Ligands in CCP4",
     description: "Rob Nicholls",
   },
   {
-    id: 29,
+    id: 30,
     link: "./slides/How-good-is-my-model-Robbie-Joosten.pptx",
     title: "How good is my model? Can I improve it? (PowerPoint)",
     description: "Robbie P. Joosten",
