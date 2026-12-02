@@ -228,29 +228,4 @@ export const extra_materials = [
     title: "Coot & Moorhen tutorial instructions",
     description: "Lucrezia Catapano",
   },
-  //{
-  //  link: "./extras/Cheat_sheet-XDSwiki.pdf",
-  //  title: "XDS cheat sheet",
-  //},
-  //{
-  //  link: "./extras/Acta-D-Shelley-Garman-RadDam-2024.pdf",
-  //  title:
-  //    "Identifying and avoiding radiation damage in macromolecular crystallography",
-  //},
-  //{
-  //  link: "./extras/Macromolecular crystallography Primer.pdf",
-  //  title: "Macromolecular crystallography (article)",
-  //},
-  //{
-  //  link: "https://dialpuri.github.io/CarbohydrateWorkshop/",
-  //  title: "Carbohydrate Workshop",
-  //},
-  //{
-  //  link: "https://github.com/wwPDB/protein-modification-extension/blob/main/Protein_modifications.md",
-  //  title: "Protein Modifications remediation",
-  //},
-  //{
-  //  link: "https://www.diamond.ac.uk/Users/Experiment-at-Diamond/IT-User-Guide/Not-at-DLS/Retrieve-data.html",
-  //  title: "Retrieve data after your session at Diamond Light Source",
-  //},
 ];

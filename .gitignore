@@ -1,3 +1,6 @@
 .DS_Store
 /dist
 node_modules
+
+# Workshop slides are kept locally and copied to the server, not committed
+public/slides/
