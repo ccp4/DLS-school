@@ -33,7 +33,6 @@ import {
   david_waterman,
   ed_lowe,
   elspeth_garman,
-  eugene_krissinel,
   grzegorz_chojnowski,
   halina_mikolajek,
   hans_gildenast,
