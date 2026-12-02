@@ -28,6 +28,12 @@ export const ukristfc: Sponsor = {
   logo: "ukri-stfc.png",
 };
 
+export const ukridri: Sponsor = {
+  name: "UKRI Digital Research Infrastructure Programme",
+  url: "https://www.ukri.org/what-we-do/browse-our-areas-of-investment-and-support/digital-research-infrastructure-programme/",
+  logo: "ukri-dri.png",
+};
+
 export const diamond: Sponsor = {
   name: "diamond",
   url: "https://www.diamond.ac.uk",
@@ -84,5 +90,5 @@ export const bruker: Sponsor = {
 export const ebi: Sponsor = {
   name: "EMBL-EBI",
   url: "https://www.ebi.ac.uk/",
-  logo: "embl.png",
+  logo: "embl-ebi.png",
 };
